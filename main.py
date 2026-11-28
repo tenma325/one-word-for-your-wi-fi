@@ -23,6 +23,12 @@ bandwidth it complains about, it arrives eventually.
 
 There is a final honesty to it: every other word on the list
 would be a review of the Wi-Fi, but this one is a quote from it.
+
+And one honest word beats the alternative: the long paragraph
+of complaints we have all typed at a support chat at midnight,
+listing every frozen call and dropped packet since spring. That
+paragraph says everything and lands nowhere. 'Buffering' says
+one thing, and everyone who reads it is already nodding.
 """
 
 from pathlib import Path
@@ -49,9 +55,9 @@ def word_stands_alone(text: str) -> bool:
 
 def main() -> None:
     assert word_stands_alone(ENTRY), "the entry must be exactly one word"
-    out = Path("/output/entry.txt")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(ENTRY + "\n", encoding="utf-8")
+    entry_file = Path("/output/entry.txt")
+    entry_file.parent.mkdir(parents=True, exist_ok=True)
+    entry_file.write_text(ENTRY + "\n", encoding="utf-8")
     print(ENTRY)
 
 

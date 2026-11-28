@@ -10,7 +10,7 @@ Entry for the make.fun bounty [One Word for Your Wi-Fi](https://make.fun/bounty/
 
 > Buffering
 
-One word that is both the diagnosis and the experience: it performs what it describes, spinning wheel and all.
+One word that is both the diagnosis and the experience: it performs what it describes, spinning wheel and all. Everyone on Earth has stared at that little spinning wheel at the worst possible moment — the climax of a film, the one sentence of a work call that actually mattered — which is why a single word is all this entry needs.
 
 ## Running the entry
 
